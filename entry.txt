@@ -1,0 +1,1 @@
+Good news: the database didn't crash, it simply achieved inbox zero — permanently. I've already filed a ticket titled "prod is a state of mind".
